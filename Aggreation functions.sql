@@ -153,7 +153,7 @@ select distinct(staff_role) from staff_table;
 
 select count(staff_role) ,staff_role from staff_table group by staff_role 
 having count(staff_role)>10  ;
-select max(staff_salary) ,staff_role from staff_table   group by staff_role
+select max(staff_salary) ,staff_role from staff_table group by staff_role
 having max(staff_salary)!=37000;
 select max(staff_salary) from staff_table ;
 
